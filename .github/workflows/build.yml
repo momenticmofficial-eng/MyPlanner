@@ -3,8 +3,12 @@ on:
   push:
   workflow_dispatch:
 jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
   build:
-    runs-on: macos-15
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - name: Xcode version
