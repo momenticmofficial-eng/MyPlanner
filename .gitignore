@@ -1,0 +1,4 @@
+*.txt.bak
+build/
+xcuserdata/
+.DS_Store
